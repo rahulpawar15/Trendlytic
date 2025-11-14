@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/conferenceslist.tsx","./src/components/dashboard.tsx","./src/components/datavisualization.tsx","./src/components/graphvisualization.tsx","./src/components/landingpage.tsx","./src/components/reports.tsx","./src/components/trendanalysis.tsx","./src/components/usermanagement.tsx"],"version":"5.9.3"}
